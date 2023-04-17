@@ -1,5 +1,32 @@
 ## CI Trigger Pipeline Commands
 ### Conda
+Introduction:
+
+This document outlines the process of creating Conda packages for the Bim2Sim project. The Bim2Sim project is a Python-based software application that requires a set of dependencies to function properly. These dependencies are packaged as Conda packages and can be installed on different operating systems.
+
+Package Versioning:
+
+The versions of the packages are defined in the setup.py files, and they are automatically transferred to the meta.yaml files using a script. Conda packages that are necessary for Bim2Sim are retrieved from the environment.yml file and added to the meta.yaml files.
+
+Package Management:
+
+Changes or new packages must be added to the appropriate file, either requirements.txt, dependency_requirements.txt, or conda_requirements.txt. The requirements.txt file should only contain Python packages that are not available in Anaconda. The dependency_requirements.txt file should contain packages that are not available in PyPI but are available on GitHub or other sources. It is recommended to include Conda packages in the conda_requirements.txt file whenever possible.
+
+Environment Management:
+
+To create the environment.yml files, run the command `python conda_recipe/generate_environment_yml.py`. This script generates three types of environments:
+
+Type 1: Contains only the packages required by Bim2Sim but not Bim2Sim itself. This type of environment is suitable for working on Bim2Sim.
+
+Type 2: Contains Bim2Sim on the current main branch.
+
+Type 3: Contains Bim2Sim on the development branch.
+
+It is recommended to use the environment.yml files to work with the Bim2Sim packages because they include PyPI packages and provide a ready-to-use environment. It is also recommended to use mamba (https://github.com/conda-forge/miniforge#mambaforge) for installation, as it is much faster than the standard conda installer. The environment can be created using the command mamba env create -f $ENV_FILE. Bim2Sim can also be installed using the command `mamba install -c bim2sim bim2sim`, but it may not include all PyPI packages.
+
+Conclusion:
+
+The Bim2Sim Conda packages and environment can be found at https://anaconda.org/bim2sim. This document provides an overview of the package and environment management process and recommends best practices for working with the Bim2Sim packages.
 
 CI_COMMAND | bim2sim/ Docker Version                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | Job                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | 
 -------- |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
