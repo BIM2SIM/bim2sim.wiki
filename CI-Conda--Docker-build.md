@@ -22,7 +22,7 @@ Type 2: Contains Bim2Sim on the current main branch.
 
 Type 3: Contains Bim2Sim on the development branch.
 
-It is recommended to use the environment.yml files to work with the Bim2Sim packages because they include PyPI packages and provide a ready-to-use environment. It is also recommended to use mamba (https://github.com/conda-forge/miniforge#mambaforge) for installation, as it is much faster than the standard conda installer. The environment can be created using the command mamba env create -f $ENV_FILE. Bim2Sim can also be installed using the command `mamba install -c bim2sim bim2sim`, but it may not include all PyPI packages.
+It is recommended to use the environment.yml files to work with the Bim2Sim packages because they include PyPI packages and provide a ready-to-use environment. It is also recommended to use mamba (https://github.com/conda-forge/miniforge#mambaforge) for installation, as it is much faster than the standard conda installer. The environment can be created using the command `mamba env create -f $ENV_FILE`. Bim2Sim can also be installed using the command `mamba install -c bim2sim bim2sim`, but it may not include all PyPI packages.
 
 Conclusion:
 
