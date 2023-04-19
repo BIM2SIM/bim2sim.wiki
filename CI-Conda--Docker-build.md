@@ -10,6 +10,7 @@
 ### The steps to create a new Conda environment and release in anaconda:
 CI_TRIGGER: environment_bim2sim_main
 CI_TRIGGER: environment_bim2sim_dev
+### The steps to create a new docker environment and release in registry and docker hub:
 ### Conda
 Introduction:
 
