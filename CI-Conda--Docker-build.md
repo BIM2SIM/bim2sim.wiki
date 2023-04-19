@@ -19,6 +19,7 @@ The versions of the packages are defined in the setup.py files, and they are aut
 Package Management:
 
 Changes or new packages must be added to the appropriate file, either requirements.txt, dependency_requirements.txt, or conda_requirements.txt. The requirements.txt file should only contain Python packages that are not available in Anaconda. The dependency_requirements.txt file should contain packages that are not available in PyPI but are available on GitHub or other sources. It is recommended to include Conda packages in the conda_requirements.txt file whenever possible.
+![ci_release_conda_workflow](https://user-images.githubusercontent.com/40233057/233049743-2c5280e1-31ef-493d-b7d2-ed87517d5da8.jpg)
 
 Environment Management:
 
