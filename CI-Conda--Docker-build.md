@@ -7,6 +7,9 @@
 4. Next, run the pipeline. This will require specifying two variables:`CI_BUILD`, which indicates what should be built depending on whether it is the develpment or main branch and `BIM2SIM_BASE_VERSION`, which specifies which version of the base BIM2ISM image should be used on which the plugins will be installed. The default value is `*`.
 5. Check the pipeline and let Conda and Docker build. If everything builds successfully, the release can be triggered manually.
 
+### The steps to create a new Conda environment and release in anaconda:
+CI_TRIGGER: environment_bim2sim_main
+CI_TRIGGER: environment_bim2sim_dev
 ### Conda
 Introduction:
 
