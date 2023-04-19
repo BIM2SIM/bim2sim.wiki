@@ -1,4 +1,12 @@
 ## CI Trigger Pipeline Commands
+### The steps to create a new Conda version are as follows:
+
+1. First, update the version in the setup.py file for both the base image and the plugins and the entire image.
+2. Next, create a new environment.yml file that defines the dependencies of the project and its plugins. This can be done by running the Python command "python conda_recipe/generate_environment_yml.py".
+3. Once the changes have been made, they should be pushed to the repository.
+4. Next, run the pipeline. This will require specifying two variables: CI_BUILD, which indicates what should be built depending on whether it is the dev or main branch; and BIM2SIM_BASE_VERSION, which specifies which version of the base BIM2ISM image should be used on which the plugins will be installed. The default value is "*".
+5. Check the pipeline and let Conda and Docker build. If everything builds successfully, the release can be triggered manually.
+
 ### Conda
 Introduction:
 
